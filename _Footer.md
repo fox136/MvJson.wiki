@@ -3,7 +3,7 @@
 
 API介绍：
 
-        CMvJson(const std::string& strSrc); // 利用字符串构造对象，若该字符串满足json语法,则构建成功，否则失败。
+	CMvJson(const std::string& strSrc); // 利用字符串构造对象，若该字符串满足json语法,则构建成功，否则失败。
 	CMvJson& operator[](const std::string& strMapKey); // 操作符重载
 	CMvJson& operator[](size_t nVecIndex); // 操作符重载，若下标非法，则返回一个无效对象。
 	CMvJson& operator=(const std::string& strValue); // 操作符重载
