@@ -2,6 +2,7 @@
 2. 简介：之所以叫MvJson是因为我们用C++标准库中的map和vector来管理对象（两个容器的首字母连起来就是Mv）,还有一个原因就是Mv自带一点音乐的感觉。我们提供的功能包括：字符串转换成json对象，对象转换成字符串，对象的增删改查等功能，满足你对工作中json的所有操作。
 
 API介绍：
+
         CMvJson(const std::string& strSrc); // 利用字符串构造对象，若该字符串满足json语法,则构建成功，否则失败。
 	CMvJson& operator[](const std::string& strMapKey); // 操作符重载
 	CMvJson& operator[](size_t nVecIndex); // 操作符重载，若下标非法，则返回一个无效对象。
