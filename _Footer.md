@@ -31,3 +31,35 @@ API介绍：
 	std::map<std::string, CMvJson>::iterator end_map(void); // 获取结束位置
 	std::vector<CMvJson>::iterator begin_vector(void); // 获取开始位置
 	std::vector<CMvJson>::iterator end_vector(void); // 获取结束位置
+
+文法规则：
+json文法描述：
+    S->{A}
+    S->[N]
+    A->agVfA
+    A->ε
+    N->SfN
+    N->ε
+    V->a
+    V->b
+    V->c
+    V->d
+    V->e
+    V->S
+    ε->空集
+    a->字符串
+    b->数字
+    c->null
+    d->true
+    e->false
+    f->,
+    g->:
+
+注意：A和N最后面不可以是，
+
+使用方法：
+将mv_json.h和mv_json.cpp复制到你的项目即可。
+
+测试代码使用示例：
+linux平台：将mv_json.h，mv_json.cpp，main.cpp和test.json复制到一个空目录，然后运行命令：  g++ mv_json.cpp main.cpp && ./a.out
+window平台: 下载vs2019，新建一个空的控制台程序，将mv_json.h，mv_json.cpp，main.cpp和test.json复制到新建的项目，点击运行就即可
