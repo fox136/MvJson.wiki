@@ -32,11 +32,9 @@ API介绍：
 	std::vector<CMvJson>::iterator begin_vector(void); // 获取开始位置
 	std::vector<CMvJson>::iterator end_vector(void); // 获取结束位置
 
-文法规则：
 json文法描述：
-
-    S->{A}
-    S->[N]
+    S->hAi
+    S->jNk
     A->agVfA
     A->ε
     N->SfN
@@ -55,7 +53,11 @@ json文法描述：
     e->false
     f->,
     g->:
-    注意：A和N最后面不可以是，
+    h->{
+    i->}
+    j->[
+    k->]
+    注意：A和N最后面不可以是f
 
 使用方法：
 
